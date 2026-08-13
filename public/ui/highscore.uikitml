@@ -1,0 +1,76 @@
+<!-- public/ui/highscore.uikitml -->
+<style>
+  .root {
+    flex-direction: column;
+    align-items: center;
+    padding: 28;
+    gap: 10;
+    background-color: rgba(0, 4, 15, 0.94);
+    border-radius: 16;
+    border-width: 2;
+    border-color: rgba(255, 200, 0, 0.6);
+    width: 340;
+  }
+  .title {
+    font-size: 26;
+    color: #ffab00;
+    margin-bottom: 8;
+  }
+  .score-row {
+    flex-direction: row;
+    justify-content: space-between;
+    width: 260;
+    padding: 6;
+    border-bottom-width: 1;
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+  .rank {
+    font-size: 16;
+    color: rgba(255, 255, 255, 0.5);
+  }
+  .hs-value {
+    font-size: 16;
+    color: #ffab00;
+  }
+  .btn {
+    padding: 12;
+    background-color: rgba(0, 200, 255, 0.15);
+    border-radius: 8;
+    border-width: 1;
+    border-color: rgba(0, 200, 255, 0.4);
+    width: 260;
+    align-items: center;
+    cursor: pointer;
+    margin-top: 10;
+  }
+  .btn-text {
+    font-size: 16;
+    color: #ffffff;
+  }
+</style>
+<Panel class="root">
+  <div class="title">HIGH SCORES</div>
+  <div class="score-row">
+    <div class="rank" id="rank-1">1.</div>
+    <div class="hs-value" id="score-1">---</div>
+  </div>
+  <div class="score-row">
+    <div class="rank" id="rank-2">2.</div>
+    <div class="hs-value" id="score-2">---</div>
+  </div>
+  <div class="score-row">
+    <div class="rank" id="rank-3">3.</div>
+    <div class="hs-value" id="score-3">---</div>
+  </div>
+  <div class="score-row">
+    <div class="rank" id="rank-4">4.</div>
+    <div class="hs-value" id="score-4">---</div>
+  </div>
+  <div class="score-row">
+    <div class="rank" id="rank-5">5.</div>
+    <div class="hs-value" id="score-5">---</div>
+  </div>
+  <div class="btn" id="btn-back">
+    <div class="btn-text">BACK</div>
+  </div>
+</Panel>

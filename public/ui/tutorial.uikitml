@@ -1,0 +1,65 @@
+<!-- public/ui/tutorial.uikitml -->
+<style>
+  .root {
+    flex-direction: column;
+    align-items: center;
+    padding: 28;
+    gap: 12;
+    background-color: rgba(0, 4, 15, 0.94);
+    border-radius: 16;
+    border-width: 2;
+    border-color: rgba(0, 200, 255, 0.6);
+    width: 400;
+  }
+  .title {
+    font-size: 26;
+    color: #00e5ff;
+    margin-bottom: 6;
+  }
+  .section-title {
+    font-size: 16;
+    color: #ff00ff;
+    margin-top: 6;
+  }
+  .info {
+    font-size: 13;
+    color: rgba(255, 255, 255, 0.8);
+    width: 340;
+  }
+  .btn {
+    padding: 12;
+    background-color: rgba(0, 200, 255, 0.15);
+    border-radius: 8;
+    border-width: 1;
+    border-color: rgba(0, 200, 255, 0.4);
+    width: 280;
+    align-items: center;
+    cursor: pointer;
+    margin-top: 10;
+  }
+  .btn-text {
+    font-size: 16;
+    color: #ffffff;
+  }
+</style>
+<Panel class="root">
+  <div class="title">HOW TO PLAY</div>
+  <div class="section-title">VR CONTROLS</div>
+  <div class="info">TRIGGER: Place domino / Tip first domino</div>
+  <div class="info">GRIP: Pick up and reposition domino</div>
+  <div class="info">THUMBSTICK: Cycle domino type</div>
+  <div class="info">POINTER: Aim placement position</div>
+  <div class="section-title">BROWSER CONTROLS</div>
+  <div class="info">LEFT CLICK: Place domino / Tip first</div>
+  <div class="info">RIGHT CLICK: Remove domino</div>
+  <div class="info">SCROLL: Cycle domino type</div>
+  <div class="info">WASD: Move camera</div>
+  <div class="section-title">GAMEPLAY</div>
+  <div class="info">Place dominoes to build chain paths</div>
+  <div class="info">Hit glowing target zones for points</div>
+  <div class="info">Longer chains = higher multipliers</div>
+  <div class="info">Special: Splitter / Bomb / Jumper</div>
+  <div class="btn" id="btn-back">
+    <div class="btn-text">BACK</div>
+  </div>
+</Panel>

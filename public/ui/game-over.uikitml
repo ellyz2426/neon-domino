@@ -1,0 +1,76 @@
+<!-- public/ui/game-over.uikitml -->
+<style>
+  .root {
+    flex-direction: column;
+    align-items: center;
+    padding: 32;
+    gap: 14;
+    background-color: rgba(0, 4, 15, 0.94);
+    border-radius: 16;
+    border-width: 2;
+    border-color: rgba(255, 0, 100, 0.6);
+    width: 380;
+  }
+  .title {
+    font-size: 32;
+    color: #ff0064;
+    margin-bottom: 4;
+  }
+  .stat-row {
+    flex-direction: row;
+    justify-content: space-between;
+    width: 280;
+    padding: 6;
+  }
+  .stat-label {
+    font-size: 14;
+    color: rgba(255, 255, 255, 0.6);
+  }
+  .stat-value {
+    font-size: 16;
+    color: #00e5ff;
+  }
+  .final-score {
+    font-size: 42;
+    color: #00e5ff;
+    margin-top: 4;
+    margin-bottom: 4;
+  }
+  .btn {
+    padding: 14;
+    background-color: rgba(0, 200, 255, 0.15);
+    border-radius: 8;
+    border-width: 1;
+    border-color: rgba(0, 200, 255, 0.4);
+    width: 280;
+    align-items: center;
+    cursor: pointer;
+    margin-top: 8;
+  }
+  .btn-text {
+    font-size: 18;
+    color: #ffffff;
+  }
+</style>
+<Panel class="root">
+  <div class="title">GAME OVER</div>
+  <div class="final-score" id="final-score">0</div>
+  <div class="stat-row">
+    <div class="stat-label">WAVES COMPLETED</div>
+    <div class="stat-value" id="waves-completed">0</div>
+  </div>
+  <div class="stat-row">
+    <div class="stat-label">LONGEST CHAIN</div>
+    <div class="stat-value" id="longest-chain">0</div>
+  </div>
+  <div class="stat-row">
+    <div class="stat-label">TARGETS HIT</div>
+    <div class="stat-value" id="targets-hit">0</div>
+  </div>
+  <div class="btn" id="btn-restart">
+    <div class="btn-text">PLAY AGAIN</div>
+  </div>
+  <div class="btn" id="btn-menu">
+    <div class="btn-text">MAIN MENU</div>
+  </div>
+</Panel>

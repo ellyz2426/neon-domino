@@ -1,0 +1,60 @@
+<!-- public/ui/hud.uikitml -->
+<style>
+  .root {
+    flex-direction: row;
+    align-items: center;
+    padding: 10;
+    gap: 20;
+    background-color: rgba(0, 4, 15, 0.8);
+    border-radius: 8;
+    border-width: 1;
+    border-color: rgba(0, 200, 255, 0.3);
+  }
+  .stat-group {
+    flex-direction: column;
+    align-items: center;
+    gap: 2;
+  }
+  .label {
+    font-size: 10;
+    color: rgba(255, 255, 255, 0.5);
+  }
+  .value {
+    font-size: 20;
+    color: #00e5ff;
+  }
+  .chain-value {
+    font-size: 20;
+    color: #ff00ff;
+  }
+  .timer-value {
+    font-size: 20;
+    color: #ffab00;
+  }
+  .domino-value {
+    font-size: 20;
+    color: #00ff88;
+  }
+</style>
+<Panel class="root">
+  <div class="stat-group">
+    <div class="label">SCORE</div>
+    <div class="value" id="score">0</div>
+  </div>
+  <div class="stat-group">
+    <div class="label">WAVE</div>
+    <div class="value" id="wave">1 / 8</div>
+  </div>
+  <div class="stat-group">
+    <div class="label">DOMINOES</div>
+    <div class="domino-value" id="domino-count">20</div>
+  </div>
+  <div class="stat-group">
+    <div class="label">CHAIN</div>
+    <div class="chain-value" id="chain-length">0</div>
+  </div>
+  <div class="stat-group">
+    <div class="label">TIME</div>
+    <div class="timer-value" id="timer">60</div>
+  </div>
+</Panel>
