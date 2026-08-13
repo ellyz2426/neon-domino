@@ -1,0 +1,45 @@
+<!-- public/ui/pause.uikitml -->
+<style>
+  .root {
+    flex-direction: column;
+    align-items: center;
+    padding: 28;
+    gap: 14;
+    background-color: rgba(0, 4, 15, 0.94);
+    border-radius: 16;
+    border-width: 2;
+    border-color: rgba(255, 200, 0, 0.6);
+    width: 340;
+  }
+  .title {
+    font-size: 28;
+    color: #ffab00;
+    margin-bottom: 8;
+  }
+  .btn {
+    padding: 14;
+    background-color: rgba(0, 200, 255, 0.15);
+    border-radius: 8;
+    border-width: 1;
+    border-color: rgba(0, 200, 255, 0.4);
+    width: 260;
+    align-items: center;
+    cursor: pointer;
+  }
+  .btn-text {
+    font-size: 18;
+    color: #ffffff;
+  }
+</style>
+<Panel class="root">
+  <div class="title">PAUSED</div>
+  <div class="btn" id="btn-resume">
+    <div class="btn-text">RESUME</div>
+  </div>
+  <div class="btn" id="btn-restart">
+    <div class="btn-text">RESTART</div>
+  </div>
+  <div class="btn" id="btn-quit">
+    <div class="btn-text">QUIT TO MENU</div>
+  </div>
+</Panel>

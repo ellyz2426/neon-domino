@@ -1,0 +1,64 @@
+<!-- public/ui/settings.uikitml -->
+<style>
+  .root {
+    flex-direction: column;
+    align-items: center;
+    padding: 28;
+    gap: 14;
+    background-color: rgba(0, 4, 15, 0.94);
+    border-radius: 16;
+    border-width: 2;
+    border-color: rgba(0, 200, 255, 0.6);
+    width: 340;
+  }
+  .title {
+    font-size: 26;
+    color: #00e5ff;
+    margin-bottom: 8;
+  }
+  .setting-row {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 280;
+    padding: 8;
+  }
+  .setting-label {
+    font-size: 14;
+    color: rgba(255, 255, 255, 0.7);
+  }
+  .setting-value {
+    font-size: 16;
+    color: #00e5ff;
+    cursor: pointer;
+  }
+  .btn {
+    padding: 12;
+    background-color: rgba(0, 200, 255, 0.15);
+    border-radius: 8;
+    border-width: 1;
+    border-color: rgba(0, 200, 255, 0.4);
+    width: 280;
+    align-items: center;
+    cursor: pointer;
+    margin-top: 8;
+  }
+  .btn-text {
+    font-size: 16;
+    color: #ffffff;
+  }
+</style>
+<Panel class="root">
+  <div class="title">SETTINGS</div>
+  <div class="setting-row">
+    <div class="setting-label">VOLUME</div>
+    <div class="setting-value" id="volume-value">HIGH</div>
+  </div>
+  <div class="setting-row">
+    <div class="setting-label">DIFFICULTY</div>
+    <div class="setting-value" id="difficulty-value">NORMAL</div>
+  </div>
+  <div class="btn" id="btn-back">
+    <div class="btn-text">BACK</div>
+  </div>
+</Panel>
